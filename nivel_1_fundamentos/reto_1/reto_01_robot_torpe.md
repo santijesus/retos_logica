@@ -154,3 +154,125 @@ BOLT-3 ahora tiene un sensor de dirección. Además de contar pasos y giros, cal
 - etc.
 
 ¿En qué coordenada (X, Y) termina BOLT-3?
+
+📘 Reto 01 — BOLT-3
+📐 Fase 1 — Diagrama de 
+   Fase 2 — Código
+Lenguaje elegido: Python
+Python
+# Leer número de instrucciones
+N = int(input())
+# CASO 1
+
+N = 5
+
+pasos_totales = 0
+giros_izquierda = 0
+giros_derecha = 0
+
+instrucciones = [
+    "AVANZA 10",
+    "GIRA DERECHA",
+    "AVANZA 5",
+    "GIRA IZQUIERDA",
+    "AVANZA 3"
+]
+
+i = 0
+
+while i < N:
+    instruccion = instrucciones[i]
+
+    if instruccion.startswith("AVANZA"):
+        pasos = int(instruccion.split()[1])
+        pasos_totales += pasos
+
+    elif instruccion == "GIRA IZQUIERDA":
+        giros_izquierda += 1
+
+    elif instruccion == "GIRA DERECHA":
+        giros_derecha += 1
+
+    i += 1
+
+print("Pasos totales:", pasos_totales)
+print("Giros izquierda:", giros_izquierda)
+print("Giros derecha:", giros_derecha)
+
+
+caso 2 
+
+# CASO 2
+
+N = 3
+
+pasos_totales = 0
+giros_izquierda = 0
+giros_derecha = 0
+
+instrucciones = [
+    "GIRA DERECHA",
+    "GIRA DERECHA",
+    "GIRA DERECHA"
+]
+
+i = 0
+
+while i < N:
+    instruccion = instrucciones[i]
+
+    if instruccion.startswith("AVANZA"):
+        pasos = int(instruccion.split()[1])
+        pasos_totales += pasos
+
+    elif instruccion == "GIRA IZQUIERDA":
+        giros_izquierda += 1
+
+    elif instruccion == "GIRA DERECHA":
+        giros_derecha += 1
+
+    i += 1
+
+print("Pasos totales:", pasos_totales)
+print("Giros izquierda:", giros_izquierda)
+print("Giros derecha:", giros_derecha)
+
+
+
+caso 3
+
+# CASO 3
+
+N = 1
+
+pasos_totales = 0
+giros_izquierda = 0
+giros_derecha = 0
+
+instrucciones = [
+    "AVANZA 100"
+]
+
+i = 0
+
+while i < N:
+    instruccion = instrucciones[i]
+
+    if instruccion.startswith("AVANZA"):
+        pasos = int(instruccion.split()[1])
+        pasos_totales += pasos
+
+    elif instruccion == "GIRA IZQUIERDA":
+        giros_izquierda += 1
+
+    elif instruccion == "GIRA DERECHA":
+        giros_derecha += 1
+
+    i += 1
+
+print("Pasos totales:", pasos_totales)
+print("Giros izquierda:", giros_izquierda)
+print("Giros derecha:", giros_derecha)
+
+
+
